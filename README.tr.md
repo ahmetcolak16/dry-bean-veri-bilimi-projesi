@@ -1,10 +1,15 @@
 # Dry Bean Sınıflandırma ve Hata Analizi
 
+[![CI](https://github.com/ahmetcolak16/dry-bean-veri-bilimi-projesi/actions/workflows/ci.yml/badge.svg)](https://github.com/ahmetcolak16/dry-bean-veri-bilimi-projesi/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-3776AB.svg)](pyproject.toml)
+[![Coverage](https://img.shields.io/badge/Coverage-95.48%25-brightgreen.svg)](tests/)
+
 [English](README.md) | **Türkçe**
 
 **UCI Dry Bean Veri Kümesi** (`13.611` ham kayıt, tekrar temizliği sonrası `13.543` benzersiz örnek, `7` fasulye türü ve `16` morfolojik özellik) üzerinde bilimsel olarak denetlenmiş ve yeniden üretilebilir çok sınıflı makine öğrenmesi projesidir. Proje; veri sızıntısız **5×5 Nested Stratified Cross-Validation**, **5 tohum × 5 fold Dermason–Sıra hata analizi** (negatif sonuçlar ve seçici tahmin dahil), kilitlenmiş **nihai SVM (RBF) değerlendirmesi** ve test edilmiş **Python paketi ile tahmin CLI'ı** içerir.
 
-> **CI Durumu:** GitHub Actions iş akışı [`.github/workflows/ci.yml`](.github/workflows/ci.yml) dosyasında yapılandırılmıştır (Ruff, ≥%85 dal kapsamlı `pytest`, CLI duman testi, `pip-audit`). Depo henüz GitHub'a yüklenmediği için CI çalışması henüz gerçekleşmemiştir.
+> **CI Doğrulaması:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) iş akışı (Ruff, ≥%85 dal kapsamlı 31 `pytest` testi, CLI duman testi ve `pip-audit`) **Python 3.11, 3.12, 3.13 ve 3.14** sürümlerinde başarıyla doğrulanmıştır.
 
 ---
 
@@ -104,7 +109,7 @@ Ayrıntılar: [`docs/DERMASON_SIRA_STUDY_DESIGN.md`](docs/DERMASON_SIRA_STUDY_DE
 
 ## Kurulum ve Kullanım
 
-> **Python uyumluluğu:** `requires-python = ">=3.11"` (sabitlenmiş `numpy==2.4.4`, `pandas==3.0.2`, `scikit-learn==1.8.0` ve `scipy==1.17.1` üst verileriyle doğrulanmıştır). Yerelde **Python 3.14.3** üzerinde doğrulanmıştır; Python 3.10 bu sabit sürümlerle **uyumlu değildir**.
+> **Python uyumluluğu:** `requires-python = ">=3.11"` (sabitlenmiş `numpy==2.4.4`, `pandas==3.0.2`, `scikit-learn==1.8.0` ve `scipy==1.17.1` üst verileriyle doğrulanmıştır). GitHub Actions CI üzerinde **Python 3.11, 3.12, 3.13 ve 3.14** sürümlerinde başarıyla doğrulanmıştır; Python 3.10 bu sabit sürümlerle **uyumlu değildir**.
 
 ```bash
 # 1. Sanal ortam oluştur ve etkinleştir

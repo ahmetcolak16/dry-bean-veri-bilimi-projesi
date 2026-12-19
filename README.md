@@ -1,10 +1,15 @@
 # Dry Bean Classification & Error Analysis
 
+[![CI](https://github.com/ahmetcolak16/dry-bean-veri-bilimi-projesi/actions/workflows/ci.yml/badge.svg)](https://github.com/ahmetcolak16/dry-bean-veri-bilimi-projesi/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-3776AB.svg)](pyproject.toml)
+[![Coverage](https://img.shields.io/badge/Coverage-95.48%25-brightgreen.svg)](tests/)
+
 **English** | [Türkçe](README.tr.md)
 
 A reproducible, scientifically audited multiclass machine learning project on the **UCI Dry Bean Dataset** (`13,611` raw records, `13,543` deduplicated across `7` bean varieties and `16` morphological features). It combines leak-free **5×5 Nested Stratified Cross-Validation**, a **5-seed × 5-fold Dermason–Sıra error-analysis study** (including honest negative results and selective prediction), a locked **final SVM (RBF) evaluation**, and a tested **Python package & CLI**.
 
-> **CI Status:** A GitHub Actions workflow is configured in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) (Ruff, `pytest` with ≥85% branch coverage, CLI smoke test, `pip-audit`). It has not yet been executed on GitHub because this repository has not been pushed.
+> **CI Verification:** Automated checks in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) (Ruff, 31 `pytest` tests with ≥85% branch coverage, CLI smoke test, and `pip-audit`) have been verified on **Python 3.11, 3.12, 3.13, and 3.14**.
 
 ---
 
@@ -104,7 +109,7 @@ Full details: [`docs/DERMASON_SIRA_STUDY_DESIGN.md`](docs/DERMASON_SIRA_STUDY_DE
 
 ## Installation & Usage
 
-> **Python compatibility:** `requires-python = ">=3.11"` (verified against pinned `numpy==2.4.4`, `pandas==3.0.2`, `scikit-learn==1.8.0`, and `scipy==1.17.1` metadata). Locally verified on **Python 3.14.3**; Python 3.10 is **not** compatible with these pinned versions.
+> **Python compatibility:** `requires-python = ">=3.11"` (verified against pinned `numpy==2.4.4`, `pandas==3.0.2`, `scikit-learn==1.8.0`, and `scipy==1.17.1` metadata). Verified in GitHub Actions CI across **Python 3.11, 3.12, 3.13, and 3.14**; Python 3.10 is **not** compatible with these pinned versions.
 
 ```bash
 # 1. Create and activate a virtual environment
