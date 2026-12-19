@@ -1,0 +1,26 @@
+﻿method,seed,delta_macro_f1_vs_baseline
+Ambiguous Suppression (Soft Downweight),42,-0.00014404870508100132
+Ambiguous Suppression (Soft Downweight),52,-0.0005773699331771854
+Ambiguous Suppression (Soft Downweight),62,-0.0008173898117667111
+Ambiguous Suppression (Soft Downweight),72,-0.0016367364888811853
+Ambiguous Suppression (Soft Downweight),82,-0.004578270579267962
+Baseline (SVC RBF),42,0.0
+Baseline (SVC RBF),52,0.0
+Baseline (SVC RBF),62,0.0
+Baseline (SVC RBF),72,0.0
+Baseline (SVC RBF),82,0.0
+Boundary Cleaning (Hard Removal),42,-0.0007837892186296491
+Boundary Cleaning (Hard Removal),52,-0.0006023108400689426
+Boundary Cleaning (Hard Removal),62,-0.0004774984545940386
+Boundary Cleaning (Hard Removal),72,-0.000998597069430196
+Boundary Cleaning (Hard Removal),82,-0.002734762119664391
+Feature Engineering,42,-0.00039075663203533837
+Feature Engineering,52,-0.001463165614330597
+Feature Engineering,62,-0.0010829567673041663
+Feature Engineering,72,-0.000624232231175248
+Feature Engineering,82,-0.0031429864046538247
+Threshold Tuning (Nested CV),42,-0.001774646095496113
+Threshold Tuning (Nested CV),52,-0.0005747296881484454
+Threshold Tuning (Nested CV),62,-0.0039406346058666
+Threshold Tuning (Nested CV),72,-0.0015694159372595662
+Threshold Tuning (Nested CV),82,-0.0010572904609719158

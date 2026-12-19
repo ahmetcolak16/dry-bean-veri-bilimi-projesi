@@ -1,0 +1,47 @@
+{
+  "locked_utc": "2026-12-19T12:31:54.838353+00:00",
+  "locked_before_test_evaluation": true,
+  "pipeline_steps": [
+    "StandardScaler",
+    "SVC(kernel='rbf')"
+  ],
+  "selection_protocol": "5-fold StratifiedKFold on X_train ONLY (scoring='f1_macro')",
+  "search_grid": {
+    "model__C": [
+      0.1,
+      1.0,
+      10.0,
+      50.0
+    ],
+    "model__gamma": [
+      "scale",
+      0.01,
+      0.1
+    ]
+  },
+  "selected_params": {
+    "model__C": 10.0,
+    "model__gamma": "scale"
+  },
+  "train_cv_best_macro_f1_mean": 0.9437643064202934,
+  "train_cv_best_macro_f1_std": 0.004680899843485886,
+  "cv_search_time_sec": 46.0374,
+  "seeds": {
+    "global_seed": 42,
+    "outer_cv_seed": 42,
+    "inner_cv_seed": 142,
+    "model_seed": 42,
+    "dummy_seed": 42,
+    "grouped_perm_cv_seed": 42,
+    "grouped_perm_repeat_seed": 42
+  },
+  "data_sha256": {
+    "Dry_Bean_Dataset.xlsx": "a9efa69741c6c5d95167c962a13da23a456f7e940402a5add12639790e01f714",
+    "dry_bean_clean.csv": "3dc5100117a32f38a23b2c5ed75534ef169f45aafa9224c130827293a27eb406",
+    "X_train.csv": "f8a17c691bbcc4e3c19c2319dfbcfe96629a1818169e84ea520518e293d0d2ea",
+    "y_train.csv": "2b23f8484673c5532c9fc6f5318ee98ce02a457517c3e95cdc5c0115193b8d38",
+    "X_test.csv": "083116aca0b408229c7696b6fda73c6759e742fefdc5097c920ca5d24ee10660",
+    "y_test.csv": "8c11ea90fee2c26757bdf03420136fe9c897539a797fc19b6750b76d3d8c1c4c"
+  },
+  "historical_test_exposure_disclosure": "X_test.csv / y_test.csv önceki proje sürümünde (eski notebooklar) kullanılmıştır. Bu yeni protokolde test seti model seçimi ve hiperparametre ayarından tamamen izole tutulmuştur; ancak sonuçlar tamamen bağımsız dış doğrulama olarak değil, ana 5x5 Nested CV kanıtına ek tek seferlik kontrol olarak değerlendirilmelidir."
+}

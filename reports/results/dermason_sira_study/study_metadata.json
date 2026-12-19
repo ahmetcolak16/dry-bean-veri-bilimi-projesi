@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-12-19T12:04:12.628082+00:00",
+  "finished_utc": "2026-12-19T12:22:35.399913+00:00",
+  "held_out_test_used": false,
+  "prechecks": {
+    "svc_ovr_argmax_predict_match_ratio": 1.0,
+    "decision_function_shape": "ovr"
+  },
+  "seeds": [
+    42,
+    52,
+    62,
+    72,
+    82
+  ],
+  "outer_splits_per_seed": 5,
+  "inner_splits": 3,
+  "search_n_jobs": 8,
+  "peak_tree_rss_mb": 1696.36,
+  "timing_sec": {
+    "binary_study_sec": 340.94,
+    "multiclass_study_sec": 748.66,
+    "total_sec": 1102.77
+  }
+}

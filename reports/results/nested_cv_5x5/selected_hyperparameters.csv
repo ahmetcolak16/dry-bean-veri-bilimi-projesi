@@ -1,0 +1,41 @@
+﻿model,fold,inner_best_macro_f1,best_params
+Dummy (Stratified),1,,{}
+Dummy (Most Frequent),1,,{}
+GaussianNB,1,0.9039529114851226,{'model__var_smoothing': 0.001}
+KNN,1,0.9367423907368293,"{'model__n_neighbors': 11, 'model__weights': 'distance'}"
+Decision Tree,1,0.9219219093196948,"{'model__max_depth': 10, 'model__min_samples_leaf': 10}"
+SVM,1,0.9424624308308545,"{'model__C': 1.0, 'model__gamma': 0.1}"
+Random Forest,1,0.9332295071907474,"{'model__max_depth': 20, 'model__min_samples_leaf': 1, 'model__n_estimators': 300}"
+MLP,1,0.9397034257537005,"{'model__alpha': 0.001, 'model__hidden_layer_sizes': (100,), 'model__learning_rate_init': 0.003}"
+Dummy (Stratified),2,,{}
+Dummy (Most Frequent),2,,{}
+GaussianNB,2,0.9065211435566374,{'model__var_smoothing': 0.001}
+KNN,2,0.9390193455035305,"{'model__n_neighbors': 7, 'model__weights': 'distance'}"
+Decision Tree,2,0.9234109314629301,"{'model__max_depth': None, 'model__min_samples_leaf': 10}"
+SVM,2,0.9441138301625219,"{'model__C': 50.0, 'model__gamma': 'scale'}"
+Random Forest,2,0.9369166308997258,"{'model__max_depth': 12, 'model__min_samples_leaf': 3, 'model__n_estimators': 300}"
+MLP,2,0.9425834418276244,"{'model__alpha': 0.001, 'model__hidden_layer_sizes': (100,), 'model__learning_rate_init': 0.003}"
+Dummy (Stratified),3,,{}
+Dummy (Most Frequent),3,,{}
+GaussianNB,3,0.9075022620387635,{'model__var_smoothing': 1e-11}
+KNN,3,0.9371196205559233,"{'model__n_neighbors': 11, 'model__weights': 'distance'}"
+Decision Tree,3,0.92424076594804,"{'model__max_depth': 10, 'model__min_samples_leaf': 10}"
+SVM,3,0.9453018447623794,"{'model__C': 10.0, 'model__gamma': 'scale'}"
+Random Forest,3,0.9364057138120984,"{'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__n_estimators': 100}"
+MLP,3,0.9430913815951418,"{'model__alpha': 0.0001, 'model__hidden_layer_sizes': (100,), 'model__learning_rate_init': 0.001}"
+Dummy (Stratified),4,,{}
+Dummy (Most Frequent),4,,{}
+GaussianNB,4,0.9080789295189516,{'model__var_smoothing': 1e-05}
+KNN,4,0.937715955451268,"{'model__n_neighbors': 11, 'model__weights': 'distance'}"
+Decision Tree,4,0.9194595698155507,"{'model__max_depth': 15, 'model__min_samples_leaf': 10}"
+SVM,4,0.94328972784011,"{'model__C': 50.0, 'model__gamma': 'scale'}"
+Random Forest,4,0.9350329031457785,"{'model__max_depth': 12, 'model__min_samples_leaf': 1, 'model__n_estimators': 300}"
+MLP,4,0.9418001075590772,"{'model__alpha': 0.0001, 'model__hidden_layer_sizes': (64,), 'model__learning_rate_init': 0.003}"
+Dummy (Stratified),5,,{}
+Dummy (Most Frequent),5,,{}
+GaussianNB,5,0.9064953086195461,{'model__var_smoothing': 0.001}
+KNN,5,0.934943844000923,"{'model__n_neighbors': 7, 'model__weights': 'uniform'}"
+Decision Tree,5,0.9171567936033064,"{'model__max_depth': 10, 'model__min_samples_leaf': 10}"
+SVM,5,0.9430750414328456,"{'model__C': 10.0, 'model__gamma': 0.1}"
+Random Forest,5,0.9317181772611438,"{'model__max_depth': 12, 'model__min_samples_leaf': 1, 'model__n_estimators': 300}"
+MLP,5,0.9409972259342914,"{'model__alpha': 0.001, 'model__hidden_layer_sizes': (128, 64), 'model__learning_rate_init': 0.003}"

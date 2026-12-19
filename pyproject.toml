@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dry-bean-classifier"
+version = "1.0.0"
+description = "Reproducible multiclass dry bean classification benchmark, Dermason-Sira error analysis, and SVM inference CLI."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ahmet Çolak" },
+    { name = "Gürhan Boğaz" },
+]
+dependencies = [
+    "joblib==1.5.3",
+    "matplotlib==3.10.8",
+    "numpy==2.4.4",
+    "openpyxl==3.1.5",
+    "pandas==3.0.2",
+    "psutil==7.2.2",
+    "scikit-learn==1.8.0",
+    "scipy==1.17.1",
+    "seaborn==0.13.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipykernel==7.2.0",
+    "jupyter==1.1.1",
+    "pip-audit>=2.7.0",
+    "pytest==9.2.0",
+    "pytest-cov>=5.0.0",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+dry-bean-predict = "dry_bean.cli:main"
+dry-bean-prepare-data = "dry_bean.data_prep:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
